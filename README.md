@@ -23,4 +23,5 @@
 - Improved UI with colors
 
 ## Author
-Aadi – Computer Science Student
+Aditya Dewangan
+
