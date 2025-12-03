@@ -1,0 +1,14 @@
+# Ignore compiled binaries
+user
+admin
+user.exe
+admin.exe
+
+# Ignore object files
+*.o
+
+# Ignore generated bank database file
+bank.dat
+
+# Ignore macOS metadata files
+.DS_Store
